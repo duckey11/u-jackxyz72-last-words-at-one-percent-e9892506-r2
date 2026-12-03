@@ -1,6 +1,6 @@
 import os
 
-TEXT = "1%. I texted your ex 'I miss you' from your phone. Autocorrect, I swear."
+TEXT = "1%. I quickly texted your ex 'I miss you' from your phone. Autocorrect, I swear."
 
 out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 path = os.path.join(out_dir, "entry.txt")
